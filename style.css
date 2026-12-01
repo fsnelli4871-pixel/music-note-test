@@ -1,0 +1,16 @@
+.note {
+  color: white;
+  background-color: red;
+  font-size: 30px;
+  width: 100px;
+  height: 55px;
+  border-radius: 50px;
+}
+
+.note:hover {
+  background-color: #FFCCCB;
+}
+
+#option {
+  display: none;
+}
