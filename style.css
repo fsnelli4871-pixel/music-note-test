@@ -1,3 +1,4 @@
+/* Sets up items in menu page in a centered column */
 #menu {
   display: flex;
   flex-direction: column;
@@ -5,6 +6,7 @@
   gap: 10px;
 }
 
+/* Formatting for note buttons. Colors and font sizes can be adjusted here */
 .note {
   color: white;
   background-color: red;
@@ -12,10 +14,12 @@
   border-radius: 50px;
 }
 
+/* Changes shade of button when a note is hovered over */
 .note:hover {
   background-color: #FFCCCB;
 }
 
+/* Initially hides the 'replay' and 'back' buttons from view */
 #option {
   display: none;
 }
